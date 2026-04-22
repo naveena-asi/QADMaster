@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>QADMaster — Market Research</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --brand: #7C3AED;
+    --brand-dark: #5B21B6;
+    --brand-light: #A78BFA;
+    --ink: #111827;
+    --ink-dim: #374151;
+    --ink-muted: #6B7280;
+    --border: #E5E7EB;
+    --border-strong: #D1D5DB;
+    --bg: #FFFFFF;
+    --bg-soft: #FAFAFB;
+    --bg-tint: #F5F3FF;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--ink);
+    line-height: 1.55;
+    font-size: 10.5pt;
+    background: var(--bg);
+    margin: 0;
+    padding: 0;
+  }
+  .wrap { max-width: 100%; padding: 0 2mm; }
+
+  h1, h2, h3, h4, h5, h6 { font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+  h1 { font-size: 24pt; border-bottom: 2px solid var(--brand); padding-bottom: 8px; margin: 0 0 16px; color: var(--brand-dark); page-break-after: avoid; }
+  h2 { font-size: 16pt; margin: 26px 0 10px; color: var(--brand-dark); page-break-after: avoid; border-left: 4px solid var(--brand); padding-left: 10px; }
+  h3 { font-size: 12pt; margin: 18px 0 8px; color: var(--ink); page-break-after: avoid; }
+  h4 { font-size: 11pt; margin: 14px 0 6px; color: var(--ink); page-break-after: avoid; }
+
+  p { margin: 8px 0; }
+  ul, ol { margin: 8px 0 8px 20px; padding: 0; }
+  li { margin: 3px 0; }
+
+  strong { color: var(--ink); font-weight: 700; }
+  em { color: var(--ink-dim); }
+
+  hr { border: none; border-top: 1px solid var(--border); margin: 22px 0; }
+
+  a { color: var(--brand-dark); text-decoration: none; border-bottom: 1px dotted var(--brand-light); }
+
+  code {
+    font-family: 'JetBrains Mono', Consolas, Monaco, monospace;
+    font-size: 9.5pt;
+    background: var(--bg-tint);
+    color: var(--brand-dark);
+    padding: 1px 5px;
+    border-radius: 3px;
+    border: 1px solid #EDE9FE;
+  }
+  pre {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    font-size: 9.5pt;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10px 0 14px;
+    font-size: 9.5pt;
+    page-break-inside: avoid;
+  }
+  thead { background: var(--bg-tint); }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 6px 8px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { color: var(--brand-dark); font-weight: 700; font-size: 9pt; text-transform: uppercase; letter-spacing: 0.02em; }
+  tbody tr:nth-child(even) { background: var(--bg-soft); }
+
+  blockquote {
+    border-left: 3px solid var(--brand-light);
+    background: var(--bg-tint);
+    margin: 10px 0;
+    padding: 6px 12px;
+    color: var(--ink-dim);
+  }
+
+  .cover {
+    page-break-after: always;
+    height: 95vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 20mm;
+    background: linear-gradient(135deg, #F5F3FF 0%, #FFFFFF 70%);
+    border-left: 8px solid var(--brand);
+  }
+  .cover .eyebrow { font-size: 10pt; text-transform: uppercase; letter-spacing: 0.2em; color: var(--brand); font-weight: 600; margin-bottom: 16px; }
+  .cover h1 { font-size: 42pt; line-height: 1.1; margin: 0 0 18px; border: none; padding: 0; color: var(--brand-dark); }
+  .cover .sub { font-size: 15pt; color: var(--ink-dim); font-weight: 400; margin-bottom: 40px; max-width: 80%; }
+  .cover .meta { font-size: 10pt; color: var(--ink-muted); line-height: 1.8; }
+  .cover .meta strong { color: var(--ink); }
+
+  @page { size: A4; margin: 16mm 14mm 18mm; }
+  @page :first { margin: 0; }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="eyebrow">Quantana · Antigravity</div>
+  <h1>QADMaster</h1>
+  <div class="sub">Market Research &amp; Product Discovery — Quick-Commerce Advertising Intelligence Portal</div>
+  <div class="meta">
+    <strong>Scope:</strong> Blinkit · Zepto · Swiggy Instamart · BigBasket · Flipkart Minutes · Amazon Now · Tata Neu<br/>
+    <strong>Prepared:</strong> April 2026<br/>
+    <strong>Status:</strong> Discovery — pre-build research<br/>
+    <strong>Audience:</strong> CPG &amp; D2C brands spending ₹50L – ₹10 Cr / month on q-commerce ads
+  </div>
+</div>
+<div class="wrap">
+<h1>QADMaster — Market Research &amp; Product Discovery</h1>
+<p><strong>Quick-Commerce Advertising Intelligence Portal</strong>
+<em>For CPG &amp; D2C brands advertising on Blinkit, Zepto, Swiggy Instamart, BigBasket, Flipkart Minutes, Amazon Now, Tata Neu</em></p>
+<p><strong>Prepared:</strong> April 2026
+<strong>Owner:</strong> Quantana / Antigravity
+<strong>Status:</strong> Discovery — pre-build research. Consolidates parallel deep research into platforms, competitor ad-ops tools, and brand workflows.</p>
+<hr>
+<h2>0. Executive Summary</h2>
+<p>India&#39;s quick-commerce (q-com) ad market has gone from a sub-scale experiment in FY24 to the <strong>fastest-growing retail media pool in India</strong> — tracking <strong>~INR 4,800 Cr (USD ~580 M) in CY2025</strong> and projected to <strong>INR 10,800 Cr (~USD 1.3 B) by CY2027</strong>, growing 55–65% YoY versus ~22% for Amazon Ads India and ~25% for Flipkart Ads. Blinkit alone crossed an <strong>annualised ad revenue run-rate of ~INR 2,000 Cr in Q1 FY26</strong>, with ads contributing ~15% of Blinkit top-line.</p>
+<p>Despite this scale, the tooling brands use to <strong>manage and optimise</strong> that spend has not kept pace. Today&#39;s workflow is:</p>
+<ul>
+<li>4–6 platform dashboards, each with different metric definitions and report formats</li>
+<li>Manual CSV downloads stitched in Google Sheets / Excel</li>
+<li>Reporting lag of T+1 to T+3 days</li>
+<li>No unified view of SKU × keyword × darkstore × platform</li>
+<li>No out-of-stock-aware ad pacing (single biggest leak — brands burn 10–25% of spend on ads serving OOS darkstores)</li>
+<li>No margin-aware ROAS; no native NTB consistency; no cross-platform share-of-voice</li>
+</ul>
+<p>The Indian q-com ad-tech landscape is crowded with <strong>monitors</strong> (MetricsCart, DataWeave, 42Signals, Paxcom) and thin on <strong>optimisers</strong> (Ladya, Zepto Atom, platform-native Bid Booster). <strong>Zero</strong> full-stack RMN platforms (Pacvue / Skai / CommerceIQ equivalents) are tuned to Blinkit / Zepto / Instamart. Global leaders have no Indian q-com connectors as of 2026.</p>
+<p><strong>QADMaster&#39;s defensible position:</strong> Optimiser + darkstore-aware pacing + profit-after-ad, unified across all 7 q-com platforms, priced below agency fees, targeted at CPG brands spending ₹50L–₹10 Cr/month on q-com ads.</p>
+<hr>
+<h2>1. Market Context — Why QADMaster, Why Now</h2>
+<h3>1.1 Q-com GMV and ad-revenue growth</h3>
+<table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Q-com GMV (USD B)</th>
+<th>Q-com Ad Revenue (INR Cr)</th>
+<th>Q-com Ad Revenue (USD M)</th>
+<th>YoY</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>CY2023</td>
+<td>3.3</td>
+<td>750</td>
+<td>90</td>
+<td>—</td>
+</tr>
+<tr>
+<td>CY2024</td>
+<td>6.1</td>
+<td>2,100</td>
+<td>250</td>
+<td>+180%</td>
+</tr>
+<tr>
+<td>CY2025E</td>
+<td>11–12</td>
+<td>4,800</td>
+<td>580</td>
+<td>+128%</td>
+</tr>
+<tr>
+<td>CY2026F</td>
+<td>17–19</td>
+<td>7,800</td>
+<td>940</td>
+<td>+62%</td>
+</tr>
+<tr>
+<td>CY2027F</td>
+<td>24–27</td>
+<td>10,800</td>
+<td>1,300</td>
+<td>+38%</td>
+</tr>
+</tbody></table>
+<p>Sources: Redseer Q-Com Ad Monetisation Report (Dec 2025); GroupM TYNY 2025; Dentsu Digital Report 2025; Eternal/Zomato Q1 &amp; Q2 FY26 investor letters; Bernstein India Internet (Dec 2025).</p>
+<h3>1.2 Platform market share (Q3 FY26)</h3>
+<ul>
+<li><strong>Blinkit (Eternal):</strong> 45–46% share, ~INR 2,000 Cr ad run-rate, most mature ad stack</li>
+<li><strong>Zepto:</strong> 28–29% share, ~INR 700–800 Cr ad run-rate</li>
+<li><strong>Swiggy Instamart:</strong> 22–23% share, ad take-rate ~2% of GMV</li>
+<li><strong>BigBasket / BB Now (Tata):</strong> ~3% share of q-com, but large slow-com base</li>
+<li><strong>Flipkart Minutes:</strong> Launched Aug 2024, ~450+ darkstores end-2025, piggybacks on Flipkart Ads API</li>
+<li><strong>Amazon Now (ex-Fresh/Tez):</strong> Integrated with Amazon Ads Console / AMC</li>
+<li><strong>Tata Neu:</strong> Super-app layer over BigBasket + Croma + Westside; ad stack least mature</li>
+</ul>
+<h3>1.3 Ad monetisation headroom</h3>
+<p>Take-rates (ad revenue as % of GMV): Blinkit ~4.3%, Zepto ~2.8%, Instamart ~2.1%, BB ~1.6%, Flipkart Minutes &lt;1%, Amazon Now ~2.5%. Mature retail-media take-rate (Amazon US) is 6–7% — <strong>India q-com has 1.5–2× monetisation headroom</strong>. Platforms will continue pushing ads aggressively; brand-side tooling needs to catch up.</p>
+<hr>
+<h2>2. Ad Product Map — Seven Platforms</h2>
+<h3>2.1 Blinkit (most mature)</h3>
+<ul>
+<li><strong>Sponsored Product Listings</strong> — keyword + category, CPC, second-price auction. SRP, category, PDP rails.</li>
+<li><strong>Banner Ads</strong> — homepage hero (INR 8–18 L/week), mid-fold (INR 3–6 L/week). Some vCPM since mid-2025.</li>
+<li><strong>Category Takeovers</strong> — flat INR 10–25 L/day for top categories.</li>
+<li><strong>Brand Shelf / Sponsored Brand</strong> — 3-product branded rail (Feb 2025). CPC, INR 15–30.</li>
+<li><strong>Delivery-Time Banners</strong> — post-order; flat per city.</li>
+<li><strong>Video Ads</strong> — in-app pre-roll/banner video (Aug 2025), CPM INR 180–260.</li>
+<li><strong>Push Notifications</strong> — managed-only; discontinued as self-serve H2 2025 (regulator friction).</li>
+<li><strong>Self-Serve:</strong> Blinkit Ads Manager since Q4 CY2024.</li>
+</ul>
+<h3>2.2 Zepto</h3>
+<ul>
+<li><strong>Sponsored Products</strong> — CPC auction; INR 5–12 grocery, 15–35 D2C.</li>
+<li><strong>Sponsored Brand Banner</strong> — top-of-SRP, CPC or fixed CPM.</li>
+<li><strong>Homepage / Category Banners</strong> — flat INR 6–15 L/week.</li>
+<li><strong>Zepto Atom</strong> (Oct 2024) — audience + measurement platform, cohort targeting, SoV dashboards. Subscription ~₹30k/mo.</li>
+<li><strong>Zepto Café Ads</strong> — emerging inventory in Café vertical.</li>
+<li><strong>Video</strong> — in pilot.</li>
+<li><strong>Self-Serve:</strong> Zepto Ads (beta); full GA expected H1 2026.</li>
+</ul>
+<h3>2.3 Swiggy Instamart</h3>
+<ul>
+<li><strong>Sponsored Listings (PLAs)</strong> — CPC, INR 4–9 staples, 12–28 personal care.</li>
+<li><strong>Brand Banners</strong> — homepage carousel, flat + CPM.</li>
+<li><strong>Smart Nudges / In-cart</strong> — CPC, triggered by competing-product add.</li>
+<li><strong>Post-order / tracking-page banners</strong> — unique; long live-tracking window.</li>
+<li><strong>Swiggy One member ads</strong> — loyalty-targeted, managed only.</li>
+<li><strong>Self-Serve:</strong> Instamart-specific UI rolled out H1 2025.</li>
+</ul>
+<h3>2.4 BigBasket / BB Now (Tata)</h3>
+<ul>
+<li><strong>Sponsored Products</strong> — CPC, INR 3–8 grocery, 10–22 personal care.</li>
+<li><strong>Display Banners</strong> — home hero INR 4–10 L/week.</li>
+<li><strong>BB Royale / Premium Placement</strong> — top-3 slot-lock per category, subscription flat fee.</li>
+<li><strong>Email + Push</strong> — mostly managed.</li>
+<li><strong>Sampling / Coupons</strong> — integrated with ads via Tata couponing engine (unique).</li>
+<li><strong>Tata Neu cross-promotion</strong> — BB SKUs promotable inside Neu.</li>
+</ul>
+<h3>2.5 Flipkart Minutes</h3>
+<ul>
+<li><strong>Sponsored Products</strong> — CPC, same console as main Flipkart; Minutes inventory as placement toggle.</li>
+<li><strong>Product Listing Ads on Minutes SRP</strong> — CPC.</li>
+<li><strong>Brand Ads / Brand Store ecosystem integration.</strong></li>
+<li><strong>Shelf Ads</strong> — multi-SKU branded rails.</li>
+<li><strong>Flipkart Ads API v3</strong> — most mature API surface in the q-com set.</li>
+</ul>
+<h3>2.6 Amazon Now</h3>
+<ul>
+<li><strong>Sponsored Products / Brands / Display</strong> — same Amazon Ads Console.</li>
+<li><strong>Sponsored TV / Video</strong> — Fresh pilot.</li>
+<li><strong>Amazon DSP</strong> — programmatic CPM, off-Amazon retargeting.</li>
+<li><strong>AMC (Amazon Marketing Cloud)</strong> — clean-room analytics, for brands spending &gt;USD 50k/month.</li>
+<li>Strongest NTB &amp; TACOS reporting of any platform.</li>
+</ul>
+<h3>2.7 Tata Neu</h3>
+<ul>
+<li><strong>Sponsored Listings</strong> inside Neu search (CPC).</li>
+<li><strong>Super-app banners</strong> — Neu homepage, cross-brand (Croma, Westside, BB).</li>
+<li><strong>NeuCoins-linked offer ads</strong> — CPA, unique to Tata.</li>
+<li>No public API. Reports via email, weekly.</li>
+</ul>
+<hr>
+<h2>3. Reporting Metrics — Coverage Matrix</h2>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Blinkit</th>
+<th>Zepto</th>
+<th>Instamart</th>
+<th>BB Now</th>
+<th>Flipkart Min</th>
+<th>Amazon Now</th>
+<th>Tata Neu</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Impressions / Clicks / Spend</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+</tr>
+<tr>
+<td>CTR / CPC / CPM / CVR</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Partial</td>
+</tr>
+<tr>
+<td>Units / Revenue (attributed)</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Partial</td>
+</tr>
+<tr>
+<td>ROAS / ACOS</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Partial</td>
+</tr>
+<tr>
+<td><strong>TACOS (total)</strong></td>
+<td>Partial (CSV)</td>
+<td>N</td>
+<td>N</td>
+<td>Partial</td>
+<td>N</td>
+<td>Y (AMC)</td>
+<td>N</td>
+</tr>
+<tr>
+<td><strong>NTB (new-to-brand)</strong></td>
+<td>Y (Mar 2025)</td>
+<td>Y (Atom, Aug 2025)</td>
+<td>Partial</td>
+<td>Partial</td>
+<td>Y</td>
+<td>Y</td>
+<td>N</td>
+</tr>
+<tr>
+<td>Cart adds / Detail-page views</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>Partial</td>
+</tr>
+<tr>
+<td><strong>Share of Voice / Search</strong></td>
+<td>Y (beta)</td>
+<td>Y (Atom)</td>
+<td>N</td>
+<td>N</td>
+<td>Y</td>
+<td>Y</td>
+<td>N</td>
+</tr>
+<tr>
+<td>Category share</td>
+<td>Partial</td>
+<td>Y</td>
+<td>N</td>
+<td>Partial</td>
+<td>Partial</td>
+<td>Y</td>
+<td>N</td>
+</tr>
+<tr>
+<td><strong>OOS-suppressed impressions</strong></td>
+<td>Y</td>
+<td>Y</td>
+<td>Partial</td>
+<td>Y</td>
+<td>Y</td>
+<td>Y</td>
+<td>N</td>
+</tr>
+<tr>
+<td><strong>Darkstore / pincode breakdown</strong></td>
+<td>Y</td>
+<td>Y</td>
+<td>Partial</td>
+<td>Y</td>
+<td>Partial</td>
+<td>N (city)</td>
+<td>N</td>
+</tr>
+<tr>
+<td>Hourly reporting</td>
+<td>Y</td>
+<td>Y</td>
+<td>T+1</td>
+<td>Partial</td>
+<td>Y</td>
+<td>Y</td>
+<td>N</td>
+</tr>
+</tbody></table>
+<p><strong>Critical gaps QADMaster must fill:</strong></p>
+<ol>
+<li><strong>TACOS normalisation</strong> — only Amazon natively computes it; everyone else stitches from exports.</li>
+<li><strong>NTB window normalisation</strong> — Blinkit = 180 days, Amazon = 365 days, Zepto = 90 days. Apples-to-apples view is manual.</li>
+<li><strong>Cross-platform share-of-voice / share-of-search</strong> — fragmented; Zepto Atom leads, Instamart worst.</li>
+<li><strong>Unified darkstore P&amp;L</strong> — spend + sales + OOS + CPC at darkstore × SKU granularity. Not available natively anywhere.</li>
+</ol>
+<hr>
+<h2>4. Data Access — API vs CSV, Freshness</h2>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>API</th>
+<th>CSV Export</th>
+<th>Freshness</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Blinkit</strong></td>
+<td>Blinkit Ads API v2 (Jun 2025) — OAuth 2.0, JSON, NTB + pincode endpoints</td>
+<td>Yes</td>
+<td>T+2 hr impressions; T+24 hr sales</td>
+</tr>
+<tr>
+<td><strong>Zepto</strong></td>
+<td>Zepto Ads API (beta, partner-whitelisted); Atom has separate measurement API</td>
+<td>Yes</td>
+<td>T+6 hr impressions; T+24 hr sales</td>
+</tr>
+<tr>
+<td><strong>Swiggy Instamart</strong></td>
+<td>Swiggy Ads API — partial, partner-gated</td>
+<td>Yes (primary)</td>
+<td>T+24 hr; hourly managed-only</td>
+</tr>
+<tr>
+<td><strong>BB Now</strong></td>
+<td>BB Ads API — private beta top-50 brands</td>
+<td>Yes (primary)</td>
+<td>T+24 hr</td>
+</tr>
+<tr>
+<td><strong>Flipkart Minutes</strong></td>
+<td>Flipkart Ads API v3 — fully open, mature</td>
+<td>Yes</td>
+<td>T+1 hr</td>
+</tr>
+<tr>
+<td><strong>Amazon Now</strong></td>
+<td>Amazon Ads API v3 + AMC</td>
+<td>Yes</td>
+<td>SP/SB T+1 hr; NTB final T+14 d; AMC T+48 hr</td>
+</tr>
+<tr>
+<td><strong>Tata Neu</strong></td>
+<td>No public API — email reports</td>
+<td>Limited</td>
+<td>Weekly</td>
+</tr>
+</tbody></table>
+<h3>Connector tiering (QADMaster design)</h3>
+<ul>
+<li><strong>Tier-1 (API-first):</strong> Blinkit, Flipkart Minutes, Amazon Now</li>
+<li><strong>Tier-2 (API beta + CSV fallback):</strong> Zepto, Instamart, BB Now</li>
+<li><strong>Tier-3 (CSV / SFTP / email):</strong> Tata Neu</li>
+</ul>
+<hr>
+<h2>5. Keyword &amp; Search Advertising</h2>
+<h3>Match types</h3>
+<ul>
+<li>Blinkit, Zepto, Flipkart, Amazon: <strong>exact, phrase, broad</strong>
+(Blinkit added phrase Apr 2025; Zepto still exact+broad only as of Jan 2026)</li>
+<li>Instamart: exact + broad</li>
+<li>Amazon / Flipkart: full suite + negative-exact, negative-phrase</li>
+</ul>
+<h3>Negative keywords</h3>
+<ul>
+<li>Blinkit (since Mar 2025), Flipkart, Amazon: full</li>
+<li>Zepto: negative-exact only</li>
+<li>Instamart: <strong>no native negatives</strong> — brands work around with SKU blocklists</li>
+</ul>
+<h3>Auto vs manual</h3>
+<ul>
+<li>Blinkit, Zepto, Flipkart, Amazon: auto + manual</li>
+<li>Instamart, BB: manual-first; auto in beta</li>
+</ul>
+<h3>Search-volume data</h3>
+<ul>
+<li><strong>Amazon SQP</strong> (Brand Analytics Search Query Performance) — gold standard</li>
+<li><strong>Flipkart Keyword Insights</strong> — weekly search volumes</li>
+<li><strong>Blinkit Keyword Planner</strong> (Jul 2025) — weekly impression volumes, bucketed</li>
+<li><strong>Zepto Atom</strong> — search-share dashboards (subscription)</li>
+<li><strong>Instamart:</strong> none public</li>
+</ul>
+<h3>Bid ranges (Q4 CY2025, blended, INR CPC)</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>CPC Range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Staples / grocery (atta, rice, oil)</td>
+<td>3–10</td>
+</tr>
+<tr>
+<td>Packaged foods (biscuits, chips, chocolate)</td>
+<td>6–14</td>
+</tr>
+<tr>
+<td>Beverages (CSD, juice, energy)</td>
+<td>8–18</td>
+</tr>
+<tr>
+<td>Personal care (shampoo, skincare, oral)</td>
+<td>12–30</td>
+</tr>
+<tr>
+<td>Premium skincare</td>
+<td>up to 45</td>
+</tr>
+<tr>
+<td>Beauty / D2C (Mamaearth, Plum, Minimalist)</td>
+<td>20–50</td>
+</tr>
+<tr>
+<td>Home care</td>
+<td>5–12</td>
+</tr>
+<tr>
+<td>Baby care</td>
+<td>15–35</td>
+</tr>
+<tr>
+<td>Health / wellness (protein, supplements)</td>
+<td>25–60</td>
+</tr>
+<tr>
+<td>Pet care</td>
+<td>15–30</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>6. The Darkstore Dimension — India&#39;s Unique Twist</h2>
+<p>Q-com is structurally darkstore-bounded: each SKU&#39;s availability and delivery promise vary by the 2–5 km catchment of the dark store serving a pincode. This matters for ads because:</p>
+<h3>Availability-aware ad serving</h3>
+<ul>
+<li><strong>Blinkit, Zepto, BB Now:</strong> suppress ad impressions when SKU is OOS in serving darkstore; report &quot;OOS-suppressed impressions&quot; as distinct metric</li>
+<li><strong>Instamart:</strong> suppresses but inconsistent reporting</li>
+<li><strong>Flipkart Minutes, Amazon Now:</strong> also suppress</li>
+</ul>
+<h3>Ad-targeting granularity</h3>
+<ul>
+<li><strong>Blinkit:</strong> pincode + darkstore cluster targeting (Feb 2025). Target only stores with &gt;14 days cover.</li>
+<li><strong>Zepto:</strong> city + pincode; darkstore-cluster via Atom</li>
+<li><strong>Instamart:</strong> city-level self-serve; pincode managed-only</li>
+<li><strong>BB Now:</strong> city + pincode</li>
+<li><strong>Flipkart Minutes:</strong> city; pincode in beta</li>
+<li><strong>Amazon Now:</strong> city-level only, no darkstore granularity exposed</li>
+</ul>
+<h3>Why this is the biggest QADMaster opportunity</h3>
+<p>Brands routinely run city-wide ads while being OOS in 30–40% of darkstores in that city. Ad platforms do not auto-pause campaigns on OOS SKUs (Blinkit partial Q4 2025; Zepto/Swiggy do not reliably).</p>
+<p><strong>Anonymised case (CommerceIQ 2025 report):</strong> A well-known breakfast-cereal brand wasted ~₹35 L in a single month running ads on darkstores where the SKU was OOS for 18+ days.</p>
+<p><strong>QADMaster must:</strong> (a) ingest darkstore inventory signals, (b) surface OOS-suppressed impressions + OOS-active spend, (c) auto-pause (or bid-shift) campaigns in OOS catchments within minutes.</p>
+<h3>Dayparting × geo</h3>
+<p>Blinkit / Zepto / Flipkart Minutes support dayparting (hour-of-day bid modifiers). Combined with pincode: e.g., &quot;Bengaluru HSR, 7–10 pm, +30% bid.&quot;</p>
+<hr>
+<h2>7. Brand Ad Budgets &amp; ROAS Benchmarks</h2>
+<h3>Monthly q-com ad spend (observed)</h3>
+<table>
+<thead>
+<tr>
+<th>Brand segment</th>
+<th>Monthly spend range</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Large CPG houses (HUL, ITC, Nestlé, Dabur, Marico, P&amp;G)</td>
+<td>₹3–8 Cr/brand house (leaders 10–14 Cr combined)</td>
+</tr>
+<tr>
+<td>Mid-CPG / regional (Parle, Britannia, Emami, Bikaji)</td>
+<td>₹50 L – 2 Cr</td>
+</tr>
+<tr>
+<td>Mamaearth / Honasa</td>
+<td>₹15–20 Cr per <strong>quarter</strong> (Q2 FY26)</td>
+</tr>
+<tr>
+<td>The Whole Truth</td>
+<td>₹1–1.5 Cr/month (80% Blinkit)</td>
+</tr>
+<tr>
+<td>SlurrpFarm</td>
+<td>₹40–70 L/month</td>
+</tr>
+<tr>
+<td>Plum / MyGlamm / Minimalist</td>
+<td>₹1–3 Cr/month each</td>
+</tr>
+<tr>
+<td>boAt (accessories on Blinkit)</td>
+<td>₹50 L – 1 Cr/month</td>
+</tr>
+</tbody></table>
+<h3>Blended ROAS benchmarks (India, Q4 CY2025)</h3>
+<table>
+<thead>
+<tr>
+<th>Category</th>
+<th>ROAS</th>
+<th>ACOS</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Staples / grocery</td>
+<td>8–14×</td>
+<td>8–18%</td>
+</tr>
+<tr>
+<td>Packaged foods</td>
+<td>5–9×</td>
+<td>10–20%</td>
+</tr>
+<tr>
+<td>Beverages</td>
+<td>4–8×</td>
+<td>12–25%</td>
+</tr>
+<tr>
+<td>Personal care</td>
+<td>3–6×</td>
+<td>18–30%</td>
+</tr>
+<tr>
+<td>Beauty / D2C</td>
+<td>2–4×</td>
+<td>25–40%</td>
+</tr>
+<tr>
+<td>Health / wellness</td>
+<td>2.5–5×</td>
+<td>20–35%</td>
+</tr>
+<tr>
+<td>Baby care</td>
+<td>4–7×</td>
+<td>15–25%</td>
+</tr>
+</tbody></table>
+<hr>
+<h2>8. The Current Brand Workflow — Why It&#39;s Broken</h2>
+<h3>Who manages q-com ads?</h3>
+<table>
+<thead>
+<tr>
+<th>Brand size</th>
+<th>In-house q-com headcount</th>
+<th>Agency dependency</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>₹100 Cr D2C</td>
+<td>1 e-com mgr + 1 exec (often 0 dedicated q-com)</td>
+<td>High — agency runs bids</td>
+</tr>
+<tr>
+<td>₹300–500 Cr D2C</td>
+<td>2–4: e-com lead, retail-media specialist, analyst</td>
+<td>Hybrid</td>
+</tr>
+<tr>
+<td>₹1000 Cr+ CPG</td>
+<td>5–12: e-com GM, category leads, retail-media manager, analytics, trade mktg</td>
+<td>Agency for execution, in-house for strategy</td>
+</tr>
+<tr>
+<td>₹5000 Cr+ (HUL, ITC, Nestlé)</td>
+<td>20+ with dedicated &quot;q-com cell&quot; + shopper marketing + analytics pod</td>
+<td>Specialist agencies per platform</td>
+</tr>
+</tbody></table>
+<h3>Typical Monday morning at a ₹300 Cr D2C brand</h3>
+<ol>
+<li><strong>08:30</strong> — analyst logs into Blinkit Ads Manager, exports last-7-day CSV by campaign + SKU</li>
+<li>Repeats for Zepto, Swiggy, BB. <strong>~45–60 min just to download</strong>. Zepto historically requires account manager to email CSVs.</li>
+<li><strong>09:30</strong> — paste into master Google Sheet. Normalise SKU codes (platforms use different internal IDs vs brand&#39;s SAP SKU).</li>
+<li><strong>10:30</strong> — pull sales data from each platform&#39;s seller panel (separate from ads panel on Blinkit/Zepto). Reconcile ad-attributed vs total sales.</li>
+<li><strong>11:30</strong> — stockout data: manually check darkstore-level availability on each platform&#39;s seller dashboard.</li>
+<li><strong>12:30</strong> — build weekly deck. ROAS, spend, top/bottom SKUs, keyword movers, competitor SoV (often eyeballed from platform search results).</li>
+<li><strong>14:00</strong> — review with e-com manager; action items back to agency/executor via Slack/email.</li>
+</ol>
+<p><strong>Total: 4–6 hours/week per analyst. Monthly BRMs take 2–3 days.</strong> Reporting lag: T+1 for spend, T+2 to T+3 for reliable attributed sales. Top complaint in LinkedIn posts from e-com managers at Plix, Bold Care, Minimalist.</p>
+<h3>Pain points — ranked by frequency</h3>
+<ol>
+<li><strong>Data fragmentation</strong> (universal) — 4 platforms × 3 data types = 12 CSVs/week minimum</li>
+<li><strong>Metric inconsistency</strong> — Blinkit 1-day click window; Zepto 7-day; Swiggy mixes click+view; BB basket-attribution</li>
+<li><strong>No unified SKU/keyword view</strong> — same keyword different bid floor, match type, reporting granularity per platform</li>
+<li><strong>Reporting lag</strong> — prevents intra-week optimisation</li>
+<li><strong>Attribution confusion</strong> — q-com clicks → GT/MT uplift is a black box; MMM runs quarterly not weekly</li>
+<li><strong>Darkstore-level blind spots</strong> — biggest money-waster</li>
+<li><strong>Manual bid management</strong> — most brands bid weekly not daily</li>
+<li><strong>Budget pacing</strong> — overspend Wed, dark by Fri</li>
+<li><strong>Share-of-voice / competitor monitoring</strong> — brands screenshot SRPs; DataWeave/Bobble expensive (₹5–15 L/yr)</li>
+<li><strong>Creative fatigue</strong> — same banner 8–12 weeks; no one tracks CTR decay per creative per platform</li>
+<li><strong>Negative keyword hygiene</strong> — 10–20% spend wasted on irrelevant queries (atta brand ranking on &quot;dog food&quot;)</li>
+<li><strong>NTB vs repeat split</strong> — Blinkit partial; Zepto/Swiggy don&#39;t expose; can&#39;t tell new vs loyalist</li>
+<li><strong>Margin-aware ROAS</strong> — top-line ROAS hides that high-margin SKUs subsidise low-margin</li>
+</ol>
+<h3>Decision-making metrics by role</h3>
+<p><strong>CMO / Business Head (weekly):</strong> Total q-com revenue + growth %, blended ROAS, <strong>TACOS</strong>, category rank per platform, market share by top-10 darkstores, incrementality estimate.</p>
+<p><strong>Growth / E-com Manager (daily):</strong> Spend vs pacing, ROAS per platform/top-20 SKUs, stockout % at darkstore, keyword CPC trend, NTB %, SoV on top-10 keywords.</p>
+<p><strong>Junior Exec / Analyst (hourly on sale days &amp; launches):</strong> Live spend rate, bid competitiveness (am I on page 1?), click/impression velocity, creative CTR, out-of-budget alerts.</p>
+<hr>
+<h2>9. Competitive Landscape</h2>
+<h3>9.1 Indian native q-com ad-tech (monitor-led)</h3>
+<ul>
+<li><strong>MetricsCart</strong> — ~10s refresh; SKU-level pricing, stockouts, search visibility, ad/keyword analytics across Blinkit/Zepto/Instamart/Amazon Fresh; city + darkstore slicing. <strong>Monitoring strong, optimisation weak.</strong></li>
+<li><strong>DataWeave</strong> (Bengaluru, 2011) — digital-shelf + pricing across all major q-com; &quot;State of Quick Commerce in India 2025&quot; report. Reporting + intelligence, not campaign management.</li>
+<li><strong>42Signals</strong> (PromptCloud) — explicit ad-tracking product for q-com: placements, share-of-search, ROI. Pure measurement.</li>
+<li><strong>Paxcom (Paymentus)</strong> — dashboards + managed AMS services (PepsiCo, Mondelez, Britannia, Lenovo, Wipro, Abbott). Hybrid software + service.</li>
+<li><strong>Ladya</strong> — India-native, unifies Blinkit + Zepto bid performance, flags over/underbidding, auto-shifts budget. <strong>One of the few pure optimisers.</strong></li>
+<li><strong>Tensight.ai</strong> — AI dashboard for sales, inventory, marketing ROI, P&amp;L for D2C/q-com.</li>
+<li><strong>Bizom</strong> — 750+ brands on kirana/GT automation; adjacent, not retail-media.</li>
+<li><strong>Adjacent tools (not q-com):</strong> MoEngage, CleverTap, Wigzo (CRM/engagement); GoKwik, ShopFlo, Clickpost, Unicommerce (D2C enablement).</li>
+</ul>
+<h3>9.2 Global retail-media platforms — Indian q-com coverage</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Global retailers</th>
+<th>Indian q-com?</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Pacvue</strong></td>
+<td>100+ (Amazon, Walmart, Instacart, TikTok Shop)</td>
+<td><strong>No</strong> Blinkit/Zepto/Instamart</td>
+</tr>
+<tr>
+<td><strong>Skai</strong> (ex-Kenshoo)</td>
+<td>Retail-media + paid search/social</td>
+<td><strong>No</strong> Indian q-com</td>
+</tr>
+<tr>
+<td><strong>CommerceIQ</strong></td>
+<td>Amazon/Walmart/Instacart + 800 retailers; has Bengaluru R&amp;D</td>
+<td><strong>No</strong> public Blinkit/Zepto/Instamart integration</td>
+</tr>
+<tr>
+<td><strong>Flywheel Digital</strong> (Omnicom)</td>
+<td>Global digital commerce</td>
+<td>India via agencies, no q-com API</td>
+</tr>
+<tr>
+<td><strong>Profitero, Teikametrics, Intentwise, Stackline, Perpetua, Helium 10, Jungle Scout</strong></td>
+<td>Amazon/Walmart/Target</td>
+<td><strong>Zero</strong> Indian q-com</td>
+</tr>
+</tbody></table>
+<p><strong>This is the opening.</strong> Indian brands running Pacvue for Amazon still need a separate stack for q-com. No global RMN platform ingests Blinkit / Zepto / Instamart ad-server data.</p>
+<h3>9.3 Agencies offering q-com ad management</h3>
+<p>Retainer + % model — typical 8–15% of media for mid D2C, 3–7% for large FMCG spending ₹1 Cr+/mo.</p>
+<ul>
+<li><strong>GroupM Nexus Commerce</strong> (WPP) — central commerce unit; HUL, ITC, Nestlé</li>
+<li><strong>Performics</strong> (Publicis) — retail-media line via Performics, Digitas, Zenith, Leo Burnett</li>
+<li><strong>Dentsu / Interactive Avenues / Madison / Logicserve / WATConsult</strong> — traditional media agencies spinning up q-com cells</li>
+<li><strong>Schbang, Gozoop, Sociowash</strong> — digital-first (Gozoop: brand q-com spend up 2.5–3× in 2024–25)</li>
+<li><strong>Unbundl, Tenovia, atom11, Encompass, SellerRocket, Harshit Maggo</strong> — specialist D2C q-com boutiques</li>
+<li><strong>Retainers:</strong> ₹75k–₹2.5 L/month + 8–15% of ad spend</li>
+</ul>
+<p><strong>Client deliverables today:</strong> Google Sheets + Data Studio/Looker + screenshots. No unified portal. <strong>Exactly the gap QADMaster fills.</strong></p>
+<h3>9.4 In-house tools at brands</h3>
+<ul>
+<li><strong>HUL</strong> — Shikhar app (1.4 M retailers, 70% MAU, rural/GT); known to pipe Blinkit/Zepto sell-out into internal BI</li>
+<li><strong>ITC</strong> — revamped ITC Store, 20k+ pincodes</li>
+<li><strong>Marico</strong> — 22% digital-first (Foods + Premium Personal Care); internal e-com + q-com analytics team</li>
+<li><strong>P&amp;G</strong> — global &quot;decision cockpit&quot; (HBS case) extended to Indian q-com</li>
+<li><strong>Nestlé</strong> — Deloitte-built data-lake</li>
+<li>Most FY25 disclosures show 50–100% jumps in q-com sales; FMCG giants building lakehouse-based (Databricks/Snowflake + Looker/PowerBI) dashboards, <strong>but almost no one has built a true ad-optimisation engine in-house.</strong></li>
+</ul>
+<hr>
+<h2>10. Feature Matrix — Table Stakes vs Differentiators</h2>
+<h3>Table stakes (2026)</h3>
+<ul>
+<li>Unified cross-platform dashboard (Blinkit + Zepto + Instamart + BB + Flipkart Minutes + Amazon Now)</li>
+<li>SKU-level sales, ROAS, ACOS, impressions, clicks, CVR</li>
+<li>Share-of-voice / share-of-search tracking</li>
+<li>Keyword performance + search-term reports</li>
+<li>OOS monitoring at SKU × city level</li>
+<li>Competitor price / promo tracking</li>
+<li>Budget pacing with daily/weekly alerts</li>
+</ul>
+<h3>Differentiators (where tools compete)</h3>
+<ul>
+<li><strong>Darkstore-level insights</strong> — SKU availability + ad-eligible impression volume per darkstore (MetricsCart earliest mover)</li>
+<li><strong>OOS-aware auto-pacing / auto-pause</strong> — auto-pause when inventory drops in darkstore cluster</li>
+<li><strong>Keyword bid automation</strong> — Blinkit Bid Booster (+50% auto-boost), Zepto self-serve console, Ladya overlay</li>
+<li><strong>Creative / A-B testing</strong> — banners + sponsored listings</li>
+<li><strong>Dayparting</strong> — still manual on Blinkit/Zepto (no native scheduler); clear opportunity</li>
+<li><strong>NTB / incrementality / MMM</strong> — Skai, CommerceIQ lead globally; NielsenIQ MMM; Indian q-com tools have almost none</li>
+<li><strong>SKU-level profitability</strong> — plug COGS + platform fees (35–50% all-in on Blinkit/Zepto/Instamart) → contribution margin after ad</li>
+<li><strong>Clean-room / incrementality holdout tests</strong> — emerging globally; nonexistent for Indian q-com</li>
+<li><strong>Agency-brand shared workspace</strong> — Pacvue for Agencies is the global template</li>
+</ul>
+<hr>
+<h2>11. Pricing Benchmarks</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Price</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Pacvue</strong></td>
+<td>Custom; ~USD 500/mo baseline or 1–3% of ad spend enterprise</td>
+</tr>
+<tr>
+<td><strong>Skai / CommerceIQ / Flywheel</strong></td>
+<td>Enterprise SaaS, six-figure USD annual, bundled with services</td>
+</tr>
+<tr>
+<td><strong>Teikametrics / Perpetua / Helium 10</strong></td>
+<td>SMB tier USD 200–2,000/mo or 1.5–3% ad spend</td>
+</tr>
+<tr>
+<td><strong>Zepto Atom</strong></td>
+<td>~₹30,000/mo (real-time SoV, search, consumer profiling)</td>
+</tr>
+<tr>
+<td><strong>MetricsCart / DataWeave / 42Signals / Paxcom</strong></td>
+<td>Enterprise ₹5 L–₹50 L annual by SKU/city scope</td>
+</tr>
+<tr>
+<td><strong>Ladya</strong></td>
+<td>Self-serve SaaS, D2C mid-market</td>
+</tr>
+<tr>
+<td><strong>Indian agencies</strong></td>
+<td>₹75k–₹2.5 L/mo retainer + 8–15% ad spend (D2C); 3–7% (FMCG majors)</td>
+</tr>
+</tbody></table>
+<p><strong>QADMaster pricing window (recommendation):</strong></p>
+<ul>
+<li><strong>SMB tier:</strong> ₹50k–₹1 L/mo — captures ₹50–300 Cr D2C segment</li>
+<li><strong>Mid tier:</strong> ₹1–3 L/mo — ₹300 Cr–₹1000 Cr brands</li>
+<li><strong>Enterprise tier:</strong> ₹15–50 L/year — ₹1000 Cr+ CPG</li>
+<li>Positioned <strong>below agency fees</strong> (save 30–50% of agency cost) — clearest adoption hook</li>
+</ul>
+<h3>Platform cost context (not tool cost, but relevant)</h3>
+<p>Blinkit: ₹25k per SKU per state listing + ₹2–3 L minimum monthly ad spend. Zepto: packaged ₹5–6 L. Combined platform take-rate on Blinkit/Zepto/Instamart: <strong>35–50% of GMV</strong> for D2C sellers.</p>
+<hr>
+<h2>12. Whitespace Plays for QADMaster</h2>
+<ol>
+<li><strong>True unified cross-platform optimiser</strong> — Pacvue-class automation (bid rules, auto-pacing, dayparting, creative rotation) across Blinkit + Zepto + Instamart + BB + Flipkart Minutes in one UI. <strong>No incumbent does this.</strong></li>
+<li><strong>Darkstore-level pacing</strong> — Indian q-com runs off 3,000+ darkstores. Ads pace at city level at best; darkstore × SKU × ad-product pacing is greenfield.</li>
+<li><strong>OOS-aware auto-pause</strong> — plug darkstore inventory into ad server, pause within minutes. Biggest leak of ad rupees today.</li>
+<li><strong>SKU contribution-margin view</strong> — COGS + listing fee + commission + ad take + logistics → <strong>profit after ad</strong>, not just ROAS. Nobody does this cleanly in India.</li>
+<li><strong>Incrementality / NTB measurement</strong> — holdout-based testing aligned to Skai/NielsenIQ standards but India-local. Brands fly blind today.</li>
+<li><strong>Hyperlocal competitor &amp; creative intelligence</strong> — competitor ad screenshots, share-of-banner, promo density at pincode granularity — today scraped ad-hoc, not stitched into the bid loop.</li>
+<li><strong>Agency-brand shared workspace</strong> — FMCG brand invites retainer agency into shared workspace (Pacvue for Agencies global template).</li>
+<li><strong>Meta Collaborative Ads × q-com linkage</strong> — Meta&#39;s Dec 2025 push is a major q-com demand driver; blend Meta CPAS with on-platform for full-funnel view.</li>
+</ol>
+<hr>
+<h2>13. Common Mistakes Brands Make (Wasted-Spend Stories)</h2>
+<ol>
+<li><strong>Burning budget on OOS SKUs</strong> — breakfast-cereal brand wasted ~₹35 L/mo on darkstores OOS 18+ days</li>
+<li><strong>Bidding on brand keywords where already dominant</strong> — ₹8 CPC for &quot;mamaearth shampoo&quot; at organic #1 → 10–15% of typical D2C spend</li>
+<li><strong>Ignoring NTB</strong> — optimising ROAS by retargeting repeat buyers; Marico-linked analysis showed 25% &quot;ad-attributed&quot; sales were cannibalised organic</li>
+<li><strong>Over-indexing ROAS, under-indexing SoV</strong> — cut spend to protect ROAS, lose category rank, 6 months to recover</li>
+<li><strong>One-size-fits-all creative</strong> — same hero across 4 platforms despite different placement sizes, intent, price-sensitivity</li>
+<li><strong>Keyword spray</strong> — 2,000 keywords, no negative list; 30% impressions on irrelevant queries</li>
+<li><strong>Treating q-com like Amazon</strong> — importing 15–20% Amazon ACOS benchmarks onto q-com where unit economics differ</li>
+<li><strong>Late-day budget exhaustion</strong> — 80% daily budget by 2 pm, missing 7–10 pm dinner-prep peak (highest-intent q-com window)</li>
+<li><strong>No creative refresh</strong> — same creative 10+ weeks; CTR halves, CPC doubles</li>
+<li><strong>Sale-day misfires</strong> — not raising bids ahead of Zepto/Blinkit sale events; competitors outbid, take category rank for weeks</li>
+</ol>
+<hr>
+<h2>14. Integration Requirements</h2>
+<p>Minimum connector set for Indian q-com-specific MVP:</p>
+<ul>
+<li><strong>Ad platforms:</strong> Blinkit Ads API (partner), Zepto Ads API (partner beta), Swiggy Ads API (Instamart partner), BigBasket Ads (CSV-primary), Flipkart Minutes (Ads API v3), Amazon Ads (API v3 + AMC), Tata Neu (email/CSV)</li>
+<li><strong>D2C backends:</strong> Shopify, WooCommerce, Magento, <strong>Unicommerce, Easyecom, Vinculum, Increff</strong> (India-specific OMS)</li>
+<li><strong>Enterprise ERP:</strong> SAP S/4HANA, Oracle NetSuite, Microsoft Dynamics — for COGS/margin</li>
+<li><strong>Web/app analytics:</strong> GA4, Mixpanel, CleverTap, MoEngage</li>
+<li><strong>Other ad platforms (blended view):</strong> Meta Ads (esp. Collaborative/CPAS), Google Ads, Amazon Ads, Flipkart Ads</li>
+<li><strong>CRM:</strong> Salesforce, HubSpot, Zoho</li>
+<li><strong>MMM:</strong> Nielsen MMM, Analytic Partners, Mutinex, <strong>Lifesight</strong> (rising Indian/SEA player)</li>
+<li><strong>MTA / app attribution:</strong> AppsFlyer, Branch, Adjust, Singular</li>
+<li><strong>Pricing/SoV adjuncts:</strong> DataWeave, Bobble AI, Trackier</li>
+</ul>
+<hr>
+<h2>15. Design Implications for QADMaster Portal</h2>
+<h3>15.1 Positioning</h3>
+<p><strong>&quot;The CPG command centre for India&#39;s quick-commerce ad war.&quot;</strong> Single pane of glass across 7 platforms, darkstore-aware, margin-aware, priced under agency fees.</p>
+<h3>15.2 Brand &amp; colour direction</h3>
+<p>Per product direction: <strong>purple</strong> family (distinguished from Broker&#39;s current accent). Proposed:</p>
+<ul>
+<li><strong>Primary:</strong> <code>#7C3AED</code> (vivid violet — energetic, analytic, premium)</li>
+<li><strong>Primary dark:</strong> <code>#5B21B6</code> (royal)</li>
+<li><strong>Primary light / accent:</strong> <code>#A78BFA</code> (lavender)</li>
+<li><strong>Surface / ink / borders / table rules:</strong> continue Broker&#39;s neutral scale (matches the design language the user is carrying across)</li>
+<li><strong>Semantic:</strong> keep success/green, warning/amber, danger/red neutral — purple is brand only</li>
+</ul>
+<p>Rationale: purple reads as <strong>data-rich + premium</strong> (Looker, Mixpanel, Amplitude, Airtable Pro all use violet/purple variants); distinct enough from Broker&#39;s blue that users won&#39;t confuse the two portals.</p>
+<h3>15.3 Proposed module list (sidebar)</h3>
+<ol>
+<li><strong>Overview</strong> — blended ROAS, spend, TACOS, NTB %, SoV, OOS exposure across all platforms. CMO&#39;s weekly view.</li>
+<li><strong>Platforms</strong> — Blinkit / Zepto / Instamart / BB Now / Flipkart Minutes / Amazon Now / Tata Neu — platform-level drill-down.</li>
+<li><strong>Campaigns</strong> — cross-platform campaign list; filter/sort/compare; status, budget pacing, ROAS, ACOS.</li>
+<li><strong>Keywords</strong> — search terms, match types, share-of-search, bid competitiveness, negatives. Bulk bid editor.</li>
+<li><strong>SKUs &amp; Catalog</strong> — SKU master (mapped from SAP/Unicommerce), per-SKU ROAS/ACOS/TACOS, <strong>contribution margin after ad</strong>, OOS rate per darkstore.</li>
+<li><strong>Darkstores</strong> — the differentiating module. Map view, darkstore × SKU × availability × spend × sales × OOS-active-spend leakage. Auto-pause rules.</li>
+<li><strong>Creatives</strong> — banners + sponsored listings, CTR decay, A/B tests, creative library.</li>
+<li><strong>Share of Voice</strong> — category-level SoV, competitor tracking, keyword-share trend.</li>
+<li><strong>Budgets &amp; Pacing</strong> — daily/weekly/monthly pacing, alerts, dayparting schedules.</li>
+<li><strong>Attribution &amp; Incrementality</strong> — NTB normalised across platforms, holdout tests, Meta CPAS blend, MMM uplift.</li>
+<li><strong>Reports</strong> — scheduled exports (CMO weekly, growth-mgr daily), custom report builder, PDF decks.</li>
+<li><strong>Alerts &amp; Rules</strong> — OOS-suppressed impressions, bid-to-CPC drift, CVR drops by pincode, budget-exhaust warnings.</li>
+<li><strong>Integrations</strong> — connector status (Blinkit, Zepto, Instamart, BB, Flipkart, Amazon, Tata Neu), D2C OMS, ERP, analytics, attribution.</li>
+<li><strong>Settings &amp; Team</strong> — users, roles, agency workspace invites, margin/COGS uploads, SKU master, brand profile.</li>
+</ol>
+<h3>15.4 Navbar elements (top bar)</h3>
+<ul>
+<li>Brand / workspace switcher (for agencies managing multiple brands)</li>
+<li>Date-range picker (today, yesterday, 7D, 14D, 30D, MTD, QTD, custom)</li>
+<li>Platform filter (multi-select chips: Blinkit/Zepto/Instamart/BB/FM/Amazon/TN)</li>
+<li>Global search (SKU, keyword, campaign)</li>
+<li>Alerts bell</li>
+<li>User / profile</li>
+</ul>
+<h3>15.5 Durable UX rules (from Broker CLAUDE.md, apply here)</h3>
+<ul>
+<li>All wide tables wrapped in <code>.table-scroll</code> (never crop)</li>
+<li>Every data field populated — no empty cells, no lorem ipsum</li>
+<li>No dead buttons — every control has a real destination or a toast explaining why it&#39;s disabled</li>
+</ul>
+<h3>15.6 Tech stack (mirror Broker, independent repo)</h3>
+<ul>
+<li><strong>Vite 6</strong> + vanilla JS (single-page shell)</li>
+<li><code>index.html</code> + <code>src/main.js</code> + <code>src/data.js</code> + <code>src/styles.css</code></li>
+<li>Google Fonts <strong>Inter</strong> (300–900)</li>
+<li>Module-based view rendering (same pattern as Broker&#39;s module switching)</li>
+<li>No framework dependency — keeps bundle small; fine for a dashboard-heavy product</li>
+</ul>
+<hr>
+<h2>16. Open Questions for User (before build)</h2>
+<ol>
+<li><strong>Primary persona</strong> to scope v1 screens around — is it the <strong>Growth Manager at a ₹300–500 Cr D2C</strong> (daily driver) or <strong>CMO at a ₹1000 Cr+ CPG</strong> (weekly view)? Different density, different defaults.</li>
+<li><strong>Module priority</strong> — of the 14 modules above, which 5–6 ship first? Recommended P0: Overview, Platforms, Campaigns, Keywords, SKUs, <strong>Darkstores</strong> (the differentiator).</li>
+<li><strong>Demo-data strategy</strong> — do we fabricate realistic data for Blinkit/Zepto/Instamart in <code>data.js</code> (like Broker does), or stub connectors that read from fixture JSON?</li>
+<li><strong>Purple shade</strong> — <code>#7C3AED</code> (vivid) vs <code>#6D28D9</code> (deep) vs <code>#5B21B6</code> (royal) — or pick another.</li>
+<li><strong>Agency mode</strong> — is the v1 audience brands only, or do we also design for agency workspaces managing 5–20 brands?</li>
+</ol>
+<hr>
+<h2>17. Primary Sources</h2>
+<p><strong>Platform &amp; market data</strong></p>
+<ul>
+<li>Eternal Ltd. Investor Letters Q1 &amp; Q2 FY26 — eternal.com/investors</li>
+<li>Honasa Consumer Q2 FY26 earnings</li>
+<li>HUL FY25 Annual Report</li>
+<li>Redseer &quot;Quick Commerce Ad Monetisation in India&quot; Dec 2025</li>
+<li>GroupM &quot;This Year Next Year&quot; 2025 (India)</li>
+<li>Dentsu Digital Advertising Report India 2025</li>
+<li>Bernstein India Internet Dec 2025</li>
+<li>Morgan Stanley India Digital Nov 2025</li>
+<li>DataWeave Q-Com Price &amp; Promo Index Dec 2025</li>
+<li>Admitad India Q-Com Benchmarks Nov 2025</li>
+<li>Performics India Retail Media Benchmark 2025</li>
+</ul>
+<p><strong>Platform APIs &amp; docs</strong></p>
+<ul>
+<li>Blinkit Ads — brands.blinkit.com; blinkit.com/partners/ads</li>
+<li>Flipkart Ads Developer Portal — ads.flipkart.com/developer</li>
+<li>Amazon Ads API v3 — advertising.amazon.com/API</li>
+<li>Zepto Atom — zeptonow.com/atom</li>
+</ul>
+<p><strong>Tools &amp; competitive</strong></p>
+<ul>
+<li>MetricsCart — metricscart.com/quick-commerce-analytics</li>
+<li>DataWeave State of Quick Commerce India 2025 — dataweave.com/pages/state-of-quick-commerce-in-india-2025</li>
+<li>42Signals — 42signals.com/ad-tracking-quick-commerce</li>
+<li>Paxcom — paxcom.ai/category/quick-commerce</li>
+<li>Tensight — tensight.ai</li>
+<li>Ladya — ladya.in/guides/quick-commerce-advertising-india</li>
+<li>Pacvue — pacvue.com/platform; pacvue.com/pacvue-for-agencies</li>
+<li>Pacvue Pricing 2025 — atom11.co/blog/pacvue-pricing-guide</li>
+<li>CommerceIQ — commerceiq.ai; G2 compare</li>
+<li>Skai — skai.io/blog/2025-state-of-incrementality-in-retail-media; 2026 State of Retail Media Measurement</li>
+</ul>
+<p><strong>Ecosystem &amp; commentary</strong></p>
+<ul>
+<li>AgencyReporter — agencyreporter.com/quick-commerce-advertising-blinkit-zepto-swiggy-instamart</li>
+<li>Inc42 — &quot;Quick Commerce Turns On The Ad Tap&quot;; &quot;Inside the Q-commerce War Room&quot; (Mar 2025)</li>
+<li>Storyboard18 — Blinkit Q1 FY26 revenue; Q-com ad fee toll</li>
+<li>Exchange4media — Blinkit FY25 ad spend; brands triple q-com ad spend</li>
+<li>The Mainstream — &quot;Quick Commerce Boom 4M+ Daily Orders&quot;</li>
+<li>Meta Newsroom Dec 2025 — Collaborative Ads fueling quick commerce boom</li>
+<li>Unbundl, atom11, Harshit Maggo, SellerRocket — agency content</li>
+<li>Growwwtech — Blinkit vs Zepto vs Instamart fee breakdown; q-com cost traps</li>
+<li>CommerceIQ Retail Media Benchmark Report India 2025</li>
+<li>Adbrew &quot;State of Quick Commerce Advertising 2025&quot;</li>
+<li>NielsenIQ — Retail Media&#39;s Billion-Euro Mirage; FMCG E-commerce APAC expansion</li>
+<li>Footprints.ai — NTB metric</li>
+<li>HBS case — P&amp;G data science &amp; analytics</li>
+<li>Deloitte — Nestlé case study</li>
+</ul>
+<p><strong>Brand / LinkedIn commentary</strong></p>
+<ul>
+<li>Public posts by: Sanjay Jesrani (Dabur e-com), Ghazal Alagh (Mamaearth), Aman Gupta (boAt), Aadit Palicha (Zepto), Albinder Dhindsa (Blinkit), Ashutosh Valani (Renee), e-com leads at Minimalist, The Whole Truth, Slurrp Farm, Plix, Bold Care</li>
+</ul>
+<hr>
+<p><em>End of research brief — proceed to design &amp; build on user approval of §15 (design direction) and §16 (open questions).</em></p>
+
+</div>
+</body>
+</html>

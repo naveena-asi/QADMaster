@@ -1,0 +1,10 @@
+node_modules/
+dist/
+_shots/
+_smoke_dom.html
+.DS_Store
+.vscode/
+.idea/
+*.log
+.env
+.env.*
